@@ -86,18 +86,19 @@ export default function Home() {
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8 }}
-          className="relative flex items-center justify-center"
+          className="relative flex items-center justify-center w-full px-4 lg:px-0"
         >
-          <div className="relative group w-full max-w-[450px]">
+          <div className="relative group w-full max-w-[320px] md:max-w-[450px]">
             {/* Animated Gradient Glow */}
             <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500 to-blue-600 blur-2xl opacity-20 group-hover:opacity-40 transition-opacity duration-500" />
             
             {/* Image Container */}
-            <div className="relative aspect-[4/5] overflow-hidden rounded-[40px] border border-white/10 bg-zinc-900 shadow-2xl">
+            <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[30px] md:rounded-[40px] border border-white/10 bg-zinc-900 shadow-2xl">
               <Image 
-                src="/profile.png" // Ensure your photo is named profile.png in the public folder
+                src="/profile.png" 
                 alt="Md. Sakibul Hassan Omi"
                 fill
+                sizes="(max-width: 768px) 100vw, 450px"
                 className="object-cover grayscale hover:grayscale-0 transition-all duration-700"
                 priority
               />
